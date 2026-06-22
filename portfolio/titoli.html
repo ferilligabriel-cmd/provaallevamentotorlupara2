@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Titoli e Riconoscimenti — Allevamento Di Tor Lupara</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      background:#070707;
+      color:#f2f2f2;
+      font-family:'Inter',sans-serif;
+      overflow-x:hidden;
+    }
+
+    :root{
+      --gold:#d4b27a;
+      --glass:rgba(255,255,255,.05);
+      --border:rgba(255,255,255,.08);
+    }
+
+    nav{
+      position:fixed;
+      top:0;
+      left:0;
+      width:100%;
+      padding:20px 8%;
+      background:rgba(0,0,0,.6);
+      backdrop-filter:blur(12px);
+      border-bottom:1px solid rgba(255,255,255,.08);
+      display:flex;
+      justify-content:space-between;
+      z-index:1000;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      font-size:.95rem;
+    }
+
+    .logo{
+      font-family:'Cormorant Garamond',serif;
+      font-size:1.8rem;
+      color:#f5e7d1;
+    }
+
+    section{
+      padding:120px 8%;
+    }
+
+    .title{
+      font-family:'Cormorant Garamond',serif;
+      font-size:4rem;
+      margin-bottom:20px;
+      color:#f5e7d1;
+    }
+
+    .sub{
+      color:#bdbdbd;
+      max-width:800px;
+      line-height:1.8;
+      margin-bottom:60px;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:var(--glass);
+      border:1px solid var(--border);
+      border-radius:25px;
+      padding:30px;
+      backdrop-filter:blur(12px);
+      transition:.4s;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+      border-color:rgba(212,178,122,.4);
+    }
+
+    .card h3{
+      color:var(--gold);
+      margin-bottom:10px;
+      font-family:'Cormorant Garamond',serif;
+    }
+
+    /* CAROUSEL */
+
+    .carousel-wrapper{
+      overflow:hidden;
+      position:relative;
+      margin-top:80px;
+    }
+
+    .carousel{
+      display:flex;
+      gap:20px;
+      animation:scroll 60s linear infinite;
+      width:max-content;
+    }
+
+    @keyframes scroll{
+      from{ transform:translateX(0); }
+      to{ transform:translateX(-50%); }
+    }
+
+    .slide{
+      min-width:320px;
+      background:var(--glass);
+      border:1px solid var(--border);
+      border-radius:20px;
+      overflow:hidden;
+    }
+
+    .slide img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .caption{
+      padding:15px;
+      font-size:.9rem;
+      color:#d0d0d0;
+    }
+
+    footer{
+      padding:40px 8%;
+      text-align:center;
+      color:#777;
+      border-top:1px solid rgba(255,255,255,.08);
+      margin-top:80px;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo">Allevamento Di Tor Lupara</div>
+    <a href="../index.html">Home</a>
+  </nav>
+
+  <section>
+
+    <h1 class="title">Titoli e Riconoscimenti</h1>
+
+    <p class="sub">
+      Una selezione dei principali titoli ottenuti dagli allevatori e dei riconoscimenti
+      conseguiti dai soggetti nelle competizioni nazionali e internazionali.
+    </p>
+
+    <!-- TITOLI ALLEVATORI -->
+
+    <div class="grid">
+
+      <div class="card">
+  <img src="../assets/img/portfolio/titoli/ispettore-zoofilo.jpg" alt="Ispettore Zoofilo" style="width:100%; height:200px; object-fit:cover; border-radius:18px; margin-bottom:15px;">
+
+  <h3>E.N.P.A.</h3>
+  <p>Tessera di riconoscimento ispettore zoofilo dell'Ente Nazionale Protezione Animali.</p>
+</div>
+
+      <div class="card">
+  <img src="../assets/img/portfolio/titoli/enci.jpg" alt="Attestazione ENCI" style="width:100%; height:200px; object-fit:cover; border-radius:18px; margin-bottom:15px;">
+
+  <h3>ATTESTATO ENCI</h3>
+  <p>Attestazione di omologazione di nome dell'affisso: "Di Tor Lupara".</p>
+</div>
+
+      <div class="card">
+  <img src="../assets/img/portfolio/titoli/giudice.jpg" alt="Esperto Giudice Alano" style="width:100%; height:200px; object-fit:cover; border-radius:18px; margin-bottom:15px;">
+
+  <h3>CARICA DI ESPERTO GIUDICE</h3>
+  <p>Nomina ad esperto giudice di esposizione per la razza ALANO.</p>
+</div>
+
+      <div class="card">
+  <img src="../assets/img/portfolio/titoli/ring.jpg" alt="Commissario di Ring" style="width:100%; height:200px; object-fit:cover; border-radius:18px; margin-bottom:15px;">
+
+  <h3>COMMISSARIO DI RING</h3>
+  <p>Libretto personale del commissario di ring.</p>
+</div>
+
+      <div class="card">
+  <img src="../assets/img/portfolio/titoli/controllore.jpg" alt="Controllore ENCI" style="width:100%; height:200px; object-fit:cover; border-radius:18px; margin-bottom:15px;">
+
+  <h3>CONTROLLORE ENCI</h3>
+  <p>Tessera di controllore di allevamento.</p>
+</div>
+
+      <div class="card">
+  <img src="../assets/img/portfolio/titoli/titoli.jpg" alt="Titoli e Riconoscimenti" style="width:100%; height:200px; object-fit:cover; border-radius:18px; margin-bottom:15px;">
+
+  <h3>TITOLI E RICONOSCIMENTI</h3>
+  <p>Collezione personale di titoli e riconoscimenti.</p>
+</div>
+
+    </div>
+
+
+ <!-- CAROUSEL FOTO -->
+
+<div class="carousel-wrapper">
+
+  <div class="carousel">
+
+    <div class="slide">
+      <img src="../assets/img/portfolio/carosello/austria.jpg" />
+      <div class="caption">Austria — Esposizione Internazionale</div>
+    </div>
+
+    <div class="slide">
+      <img src="../assets/img/portfolio/carosello/castelverde.jpg" />
+      <div class="caption">Castelverde — Raduno cinofilo</div>
+    </div>
+
+    <div class="slide">
+      <img src="../assets/img/portfolio/carosello/expo1980.jpg" />
+      <div class="caption">Expo 1980 — Storico riconoscimento</div>
+    </div>
+
+    <div class="slide">
+      <img src="../assets/img/portfolio/carosello/finlandia.jpg" />
+      <div class="caption">Finlandia — Competizione internazionale</div>
+    </div>
+
+    <div class="slide">
+      <img src="../assets/img/portfolio/carosello/frankfurt.jpg" />
+      <div class="caption">Frankfurt — Expo europea</div>
+    </div>
+
+    <div class="slide">
+      <img src="../assets/img/portfolio/carosello/grosseto.jpg" />
+      <div class="caption">Grosseto — Selezione di razza</div>
+    </div>
+
+    <div class="slide">
+      <img src="../assets/img/portfolio/carosello/insurbia.jpg" />
+      <div class="caption">Insurbia Winner Show</div>
+    </div>
+
+    <div class="slide">
+      <img src="../assets/img/portfolio/carosello/klagenfurt.jpg" />
+      <div class="caption">Klagenfurt — Best in Show</div>
+    </div>
+
+    <div class="slide">
+      <img src="../assets/img/portfolio/carosello/komaron.jpg" />
+      <div class="caption">Komaron — Titolo internazionale</div>
+    </div>
+
+    <div class="slide">
+      <img src="../assets/img/portfolio/carosello/montegiorgio.jpg" />
+      <div class="caption">Montegiorgio — Expo nazionale</div>
+    </div>
+
+    <div class="slide">
+      <img src="../assets/img/portfolio/carosello/mosca.jpg" />
+      <div class="caption">Mosca — Competizione europea</div>
+    </div>
+
+    <div class="slide">
+      <img src="../assets/img/portfolio/carosello/ndsmosca.jpg" />
+      <div class="caption">NDS Mosca — Riconoscimento speciale</div>
+    </div>
+
+    <div class="slide">
+      <img src="../assets/img/portfolio/carosello/neuvic.jpg" />
+      <div class="caption">Neuvic — Esposizione cinofila</div>
+    </div>
+
+    <div class="slide">
+      <img src="../assets/img/portfolio/carosello/provacae1.jpg" />
+      <div class="caption">Prova CAE1 — Affidabilità ed equilibrio</div>
+    </div>
+
+    <div class="slide">
+      <img src="../assets/img/portfolio/carosello/regionale.jpg" />
+      <div class="caption">Esposizione Regionale</div>
+    </div>
+
+    <div class="slide">
+      <img src="../assets/img/portfolio/carosello/rosignano.jpg" />
+      <div class="caption">Rosignano — Expo cinofila</div>
+    </div>
+
+    <div class="slide">
+      <img src="../assets/img/portfolio/carosello/russia.jpg" />
+      <div class="caption">Russia — Competizione internazionale</div>
+    </div>
+
+    <div class="slide">
+      <img src="../assets/img/portfolio/carosello/siracusa.jpg" />
+      <div class="caption">Siracusa — Raduno nazionale</div>
+    </div>
+
+    <div class="slide">
+      <img src="../assets/img/portfolio/carosello/spagna.jpg" />
+      <div class="caption">Spagna — Campionato europeo</div>
+    </div>
+
+    <div class="slide">
+      <img src="../assets/img/portfolio/carosello/torino.jpg" />
+      <div class="caption">Torino — Best of Breed</div>
+    </div>
+
+    <div class="slide">
+      <img src="../assets/img/portfolio/carosello/viterbo.jpg" />
+      <div class="caption">Viterbo — Expo nazionale</div>
+    </div>
+
+    <div class="slide">
+      <img src="../assets/img/portfolio/carosello/volantinoprovacae1.jpg" />
+      <div class="caption">Volantino Prova CAE1</div>
+    </div>
+
+    <div class="slide">
+      <img src="../assets/img/portfolio/carosello/wds.jpg" />
+      <div class="caption">World Dog Show</div>
+    </div>
+
+    <div class="slide">
+      <img src="../assets/img/portfolio/carosello/world-dog.jpg" />
+      <div class="caption">World Dog Competition</div>
+    </div>
+
+  </div>
+
+</div>
+
+  </section>
+
+  <footer>
+    © 2026 Allevamento Di Tor Lupara — Tutti i diritti riservati
+  </footer>
+
+</body>
+
+</html>

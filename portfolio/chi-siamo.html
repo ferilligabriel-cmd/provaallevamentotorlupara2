@@ -1,0 +1,754 @@
+
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Chi Siamo — Allevamento Di Tor Lupara</title>
+
+  <meta name="description"
+    content="Scopri la storia dell'Allevamento Di Tor Lupara, una tradizione familiare dal 1972 dedicata alla selezione di Alani, Chihuahua e Spitz nano.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:#070707;
+      color:#f2f2f2;
+      font-family:'Inter',sans-serif;
+      overflow-x:hidden;
+    }
+
+    :root{
+      --gold:#d4b27a;
+      --champagne:#f5e7d1;
+      --glass:rgba(255,255,255,.05);
+      --border:rgba(255,255,255,.08);
+    }
+
+    section{
+      padding:120px 8%;
+      position:relative;
+    }
+
+    nav{
+      position:fixed;
+      top:0;
+      left:0;
+      width:100%;
+      padding:25px 8%;
+      z-index:1000;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      backdrop-filter:blur(12px);
+      background:rgba(0,0,0,.45);
+      border-bottom:1px solid rgba(255,255,255,.06);
+    }
+
+    .logo{
+      font-family:'Cormorant Garamond',serif;
+      color:var(--champagne);
+      font-size:2rem;
+      letter-spacing:2px;
+    }
+
+    nav ul{
+      display:flex;
+      gap:35px;
+      list-style:none;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      transition:.3s;
+      font-size:.95rem;
+    }
+
+    nav a:hover{
+      color:var(--gold);
+    }
+
+    .hero{
+      height:75vh;
+      display:flex;
+      align-items:center;
+      position:relative;
+      overflow:hidden;
+    }
+
+  .hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+  linear-gradient(to bottom, rgba(0,0,0,.5), rgba(0,0,0,.8)),
+  url('../assets/img/portfolio/header-chi-siamo/header.jpg');
+  background-size:cover;
+ background-position:center 42%;
+  transform:scale(1.05);
+}
+
+    .hero-content{
+      position:relative;
+      z-index:2;
+      max-width:850px;
+    }
+
+    .hero-sub{
+      color:var(--gold);
+      letter-spacing:4px;
+      margin-bottom:20px;
+      text-transform:uppercase;
+      font-size:.9rem;
+    }
+
+    .hero h1{
+      font-family:'Cormorant Garamond',serif;
+      font-size:6rem;
+      line-height:1;
+      margin-bottom:30px;
+      color:var(--champagne);
+    }
+
+    .hero p{
+      color:#d4d4d4;
+      line-height:1.9;
+      max-width:650px;
+      font-size:1.05rem;
+    }
+
+    .section-title{
+      font-family:'Cormorant Garamond',serif;
+      font-size:4rem;
+      color:var(--champagne);
+      margin-bottom:20px;
+    }
+
+    .section-sub{
+      max-width:750px;
+      color:#bdbdbd;
+      line-height:1.9;
+      margin-bottom:70px;
+    }
+
+    .glass{
+      background:var(--glass);
+      border:1px solid var(--border);
+      backdrop-filter:blur(16px);
+      border-radius:35px;
+    }
+
+    .breeders{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+      gap:40px;
+    }
+
+    .breeder-card{
+      overflow:hidden;
+      transition:.5s;
+    }
+
+    .breeder-card:hover{
+      transform:translateY(-10px);
+    }
+
+    .breeder-img{
+      height:420px;
+      overflow:hidden;
+    }
+
+  .breeder-img{
+  width: 100%;
+  height: 420px;   /* puoi aumentare o diminuire */
+  overflow: hidden;
+}
+
+.breeder-img img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 10%; /* regola qui lo spostamento verticale */
+  transition: 1s;
+}
+
+    .breeder-card:hover img{
+      transform:scale(1.08);
+    }
+
+    .breeder-content{
+      padding:35px;
+    }
+
+    .breeder-content h3{
+      font-family:'Cormorant Garamond',serif;
+      font-size:2.5rem;
+      margin-bottom:10px;
+      color:var(--gold);
+    }
+
+    .breeder-role{
+      color:#a9a9a9;
+      margin-bottom:25px;
+      letter-spacing:2px;
+      text-transform:uppercase;
+      font-size:.8rem;
+    }
+
+    .breeder-content p{
+      color:#d0d0d0;
+      line-height:1.9;
+    }
+
+    .bio-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:35px;
+      margin-top:60px;
+    }
+
+    .bio-box{
+      padding:45px;
+    }
+
+    .bio-box h3{
+      font-size:2rem;
+      margin-bottom:25px;
+      color:var(--gold);
+      font-family:'Cormorant Garamond',serif;
+    }
+
+    .bio-box p{
+      line-height:2;
+      color:#d1d1d1;
+    }
+
+    .cert-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:30px;
+    }
+
+    .cert-card{
+  width:100%;
+  height:100%;
+  padding:40px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  transition:.5s;
+  cursor:pointer;
+}
+.awards-section{
+  overflow:hidden;
+}
+
+.cert-3d-wrapper{
+  perspective:1800px;
+  height:500px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin-top:40px;
+}
+
+.cert-3d{
+  position:relative;
+  width:320px;
+  height:320px;
+  transform-style:preserve-3d;
+  animation:rotateCards 35s linear infinite;
+}
+
+.cert-3d:hover{
+  animation-play-state:paused;
+}
+
+@keyframes rotateCards{
+  from{
+    transform:rotateY(0deg);
+  }
+  to{
+    transform:rotateY(360deg);
+  }
+}
+
+.cert-item{
+  position:absolute;
+  width:320px;
+  height:220px;
+  left:0;
+  top:0;
+  text-decoration:none;
+  color:inherit;
+}
+
+.cert-item:nth-child(1){
+  transform:rotateY(0deg) translateZ(420px);
+}
+
+.cert-item:nth-child(2){
+  transform:rotateY(90deg) translateZ(420px);
+}
+
+.cert-item:nth-child(3){
+  transform:rotateY(180deg) translateZ(420px);
+}
+
+.cert-item:nth-child(4){
+  transform:rotateY(270deg) translateZ(420px);
+}
+
+.cert-item:hover .cert-card{
+  transform:scale(1.08);
+  border:1px solid rgba(212,178,122,.35);
+  box-shadow:0 20px 50px rgba(212,178,122,.15);
+}
+
+    .cert-card:hover{
+      transform:translateY(-8px);
+      box-shadow:0 15px 40px rgba(212,178,122,.08);
+      border:1px solid rgba(212,178,122,.25);
+    }
+
+    .cert-card h4{
+      color:var(--gold);
+      font-size:1.5rem;
+      margin-bottom:15px;
+      font-family:'Cormorant Garamond',serif;
+    }
+
+    .cert-card p{
+      color:#bcbcbc;
+      line-height:1.8;
+    }
+
+    .timeline{
+      position:relative;
+      margin-top:80px;
+      padding-left:40px;
+      border-left:1px solid rgba(212,178,122,.3);
+    }
+
+    .timeline-item{
+      margin-bottom:60px;
+      position:relative;
+    }
+
+    .timeline-item::before{
+      content:"";
+      width:16px;
+      height:16px;
+      border-radius:50%;
+      background:var(--gold);
+      position:absolute;
+      left:-49px;
+      top:8px;
+      box-shadow:0 0 20px rgba(212,178,122,.5);
+    }
+
+    .timeline-item h3{
+      color:var(--gold);
+      margin-bottom:12px;
+      font-size:1.6rem;
+      font-family:'Cormorant Garamond',serif;
+    }
+
+    .timeline-item p{
+      color:#cfcfcf;
+      line-height:1.9;
+    }
+
+    footer{
+      padding:50px 8%;
+      border-top:1px solid rgba(255,255,255,.06);
+      display:flex;
+      justify-content:space-between;
+      flex-wrap:wrap;
+      gap:20px;
+      color:#8d8d8d;
+    }
+
+    footer h3{
+      font-family:'Cormorant Garamond',serif;
+      color:var(--champagne);
+      font-size:2rem;
+    }
+
+    @media(max-width:900px){
+
+      .hero h1{
+        font-size:4rem;
+      }
+
+      .bio-grid{
+        grid-template-columns:1fr;
+      }
+
+      nav ul{
+        display:none;
+      }
+
+      .section-title{
+        font-size:3rem;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <nav>
+
+    <div class="logo">Allevamento Di Tor Lupara</div>
+
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="#">Chi siamo</a></li>
+      <li><a href="#">Razze</a></li>
+      <li><a href="#">Contatti</a></li>
+    </ul>
+
+  </nav>
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <div class="hero-sub">
+        Dal 1972 — Tradizione Familiare
+      </div>
+
+      <h1>
+        Chi Siamo
+      </h1>
+
+      <p>
+        Oltre cinquant’anni di selezione, esperienza e passione tramandata nel tempo.
+        Una storia costruita attraverso l’amore autentico per i cani e il rispetto
+        della genealogia.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section>
+
+    <h2 class="section-title">Gli allevatori</h2>
+
+    <p class="section-sub">
+      Una famiglia, una storia, una passione tramandata nel tempo.
+    </p>
+
+    <div class="breeders">
+
+      <div class="breeder-card glass">
+
+        <div class="breeder-img">
+          <img src="../assets/img/portfolio/header-chi-siamo/salvatore.jpg">
+        </div>
+
+        <div class="breeder-content">
+
+          <h3>Salvatore Facella</h3>
+
+          <div class="breeder-role">
+            Fondatore storico
+          </div>
+
+          <p>
+            Fondatore dell’allevamento Di Tor Lupara e figura centrale nella
+            crescita dell’affisso storico attivo dal 1972.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="breeder-card glass">
+
+        <div class="breeder-img">
+          <img src="../assets/img/portfolio/header-chi-siamo/diana.jpg">
+        </div>
+
+        <div class="breeder-content">
+
+          <h3>Diana Facella</h3>
+
+          <div class="breeder-role">
+            Allevatrice
+          </div>
+
+          <p>
+            Continuazione della tradizione familiare attraverso passione,
+            cura quotidiana e selezione responsabile.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="biografia" class="story">
+
+    <h2 class="section-title">Biografia</h2>
+
+    <div class="bio-grid">
+
+      <div class="bio-box glass">
+
+        <h3>Salvatore Facella</h3>
+
+  <p>
+  L’infanzia di Salvatore Facella è stata segnata da un profondo legame con il mondo animale,
+  iniziato con la compagnia di Sabù, un cane allora conosciuto come cane-lupo. A questo primo
+  compagno si sono poi affiancati numerosi gatti, canarini e altri animali, alimentando fin da
+  subito una naturale sensibilità verso il mondo cinofilo.
+  <br><br>
+
+  Nato a Lercara Friddi (PA), vive a Roma dal 1957. È perito industriale e parla inglese e francese.
+  Ha ricoperto il ruolo di ex Capo Personale Viaggiante delle Ferrovie dello Stato presso Roma Termini.
+  <br><br>
+
+  La passione per il cane Alano ha sempre rappresentato il punto centrale del suo percorso:
+  dal 1972 alleva Alani a Tor Lupara, località da cui deriva il nome dell’allevamento, con affisso
+  “Di Tor Lupara” ufficialmente riconosciuto dal 1977.
+  <br><br>
+
+  Tra tutte le razze, l’Alano è sempre stato il riferimento ideale, presente come immagine costante
+  e punto fermo della sua attività allevatoriale. Nel 1972 arriva la prima femmina, Ara, mantello
+  tigrato, che segna l’inizio concreto del percorso di selezione. Due anni più tardi viene accoppiata
+  con Arco v. Orhengipfel (Ch Zorn v. Schafenbruk), dando origine alla prima cucciolata di arlecchini
+  e neri, avviando ufficialmente l’allevamento.
+  <br><br>
+
+  Da quel momento inizia un lavoro continuo e strutturato di selezione genetica, attraverso
+  l’introduzione di soggetti provenienti dai più importanti allevamenti europei, contribuendo alla
+  costruzione di una linea allevatoriale solida, riconosciuta e di alto livello.
+  <br><br>
+
+  L’attività si è estesa nel tempo con numerose monte effettuate con stalloni di grande prestigio
+  internazionale e con la nascita di soggetti esportati in diversi Paesi del mondo, tra cui Stati Uniti,
+  Brasile, Francia, Grecia, Nigeria, Svizzera, Spagna, Danimarca, Russia e Malta, contribuendo alla
+  diffusione di una linea di cani apprezzata anche a livello internazionale.
+  <br><br>
+
+  <strong>Esperienze e riconoscimenti professionali:</strong><br><br>
+
+  - Esperto Giudice Internazionale F.C.I. dal 2007<br>
+  - Specialista razza Alano Tedesco<br>
+  - Giudice per Mastino Napoletano, Dobermann, Australian Shepherd, Cane Lupo Cecoslovacco,<br>
+    Pastore dell’Asia Centrale, Mastino Tibetano, English Bulldog, Border Collie, Collie Scozzese pelo lungo, Shetland<br>
+  - Valutatore Junior Handler<br>
+  - Valutatore Koerung EuDDC<br>
+  - Giudice CAE1 (Controllo Affidabilità ed Equilibrio Psichico del cane) dal 2016<br>
+  - Formatore e tutor nuovi giudici dal 2012<br>
+  - Controllore cucciolate ENCI dal 1995<br>
+  - Commissario di ring dal 1977 alla nomina a giudice<br><br>
+
+  <strong>Attività e incarichi:</strong><br><br>
+
+  - Organizzatore di numerosi raduni nazionali di Alani a Roma e dintorni<br>
+  - Vice Presidente SIA per oltre 15 anni<br>
+  - Probiviro del Club per breve periodo<br>
+  - Ispettore zoofilo ENPA (1982)<br>
+  - Fondatore sezione laziale Federazione Felina Italiana (1976)<br>
+  - Organizzatore delle prime mostre internazionali feline a Roma (1978–1979, Ergife Hotel)<br>
+  - Istruttore monta western e scout trekking a cavallo (1994)
+</p>
+
+      </div>
+
+      <div class="bio-box glass">
+
+        <h3>Diana Facella</h3>
+
+        <p>
+  La passione per il mondo animale nasce fin dall’infanzia, trasmessa
+  dai miei genitori attraverso la vita quotidiana all’interno del loro
+  allevamento di Alani. Crescere accanto ai cuccioli, condividendo ogni
+  momento dell’attività allevatoriale, ha rappresentato una vera scuola
+  di esperienza, dedizione e sensibilità.
+  <br><br>
+  Negli anni ho vissuto intensamente ogni aspetto di questo percorso:
+  dai viaggi in Italia e all’estero per la selezione delle migliori linee
+  genealogiche, alle lunghe notti dedicate all’assistenza delle fattrici,
+  fino ai week-end trascorsi nelle esposizioni cinofile e alle inevitabili
+  emergenze affrontate insieme ai veterinari di fiducia.
+  <br><br>
+  Tutto questo ha contribuito a formare la mia esperienza e la mia visione
+  dell’allevamento: un impegno quotidiano fatto di responsabilità,
+  attenzione e profondo rispetto per ogni cane.
+  <br><br>
+  Oggi porto avanti questa tradizione dedicandomi in particolare a due razze
+  che amo profondamente e che allevo nel pieno rispetto degli standard:
+  il Chihuahua, straordinario per il perfetto equilibrio tra eleganza,
+  temperamento e struttura compatta, e lo Spitz Nano Tedesco
+  (Volpino di Pomerania), apprezzato per il suo fascino distintivo,
+  la vivacità e l’inconfondibile somiglianza alla volpe selvatica.
+  <br><br>
+
+<strong>Esperienze e riconoscimenti professionali:</strong><br><br>
+
+- Controllore cucciolate ENCI dal 2018<br>
+- Commissario di ring ENCI dal 2016
+</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+ <section id="titoli" class="story">
+
+  <h2 class="section-title">Titoli e riconoscimenti</h2>
+
+  <p class="section-sub">
+    Attestazioni, esposizioni e percorsi costruiti nel tempo.
+  </p>
+
+  <div class="cert-3d-wrapper">
+
+    <div class="cert-3d">
+
+      <a href="titoli.html" class="cert-item">
+        <div class="cert-card glass">
+          <h4>TITOLI e RICONOSCIMENTI</h4>
+          <p>
+            clicca per visualizzare l’elenco completo dei titoli ottenuti nel corso degli anni.
+          </p>
+        </div>
+      </a>
+
+      <div class="cert-item">
+        <div class="cert-card glass">
+          <h4>Esposizioni</h4>
+          <p>
+            Partecipazione a esposizioni nazionali e internazionali.
+          </p>
+        </div>
+      </div>
+
+      <a href="genealogie.html" class="cert-item">
+        <div class="cert-card glass">
+          <h4>Genealogie</h4>
+          <p>
+            clicca per visualizzare le genealogie dei nostri cani e scoprire le linee di sangue che abbiamo selezionato nel tempo.
+          </p>
+        </div>
+      </a>
+
+      <div class="cert-item">
+        <div class="cert-card glass">
+          <h4>Dal 1972</h4>
+          <p>
+            Oltre cinquant’anni di esperienza e tradizione familiare.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+  <section>
+
+    <h2 class="section-title">La nostra storia</h2>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <h3>1972</h3>
+        <p>
+          Nasce l’allevamento Di Tor Lupara con l’obiettivo di creare
+          una selezione elegante e riconoscibile.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Anni successivi</h3>
+        <p>
+          Crescita dell’allevamento attraverso esperienza,
+          selezione e partecipazioni nel mondo cinofilo.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Oggi</h3>
+        <p>
+          La tradizione continua con la stessa passione tramandata nel tempo.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <footer>
+
+    <div>
+      <h3>Allevamento Di Tor Lupara</h3>
+    </div>
+
+    <div>
+      © 2026 — Tutti i diritti riservati
+    </div>
+
+  </footer>
+
+  <script>
+
+    gsap.registerPlugin(ScrollTrigger);
+
+    gsap.utils.toArray("section").forEach(section => {
+
+      gsap.from(section, {
+        opacity:0,
+        y:100,
+        duration:1.2,
+        scrollTrigger:{
+          trigger:section,
+          start:"top 80%"
+        }
+      });
+
+    });
+
+  </script>
+
+</body>
+</html>
+

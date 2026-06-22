@@ -1,0 +1,910 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Allevamento Alani, Chihuahua e Spitz Nano a Roma | Di Tor Lupara dal 1972</title>
+
+  <meta name="description" content="Allevamento Di Tor Lupara a Roma dal 1972. Selezione professionale di Alani Tedeschi, Chihuahua e Spitz Nano con genealogie certificate, esperienza cinofila e linee di sangue prestigiose." />
+  <meta name="keywords" content="allevamento alani roma, allevamento chihuahua roma, allevamento spitz nano roma, alani lazio, chihuahua lazio, spitz nano lazio, allevamento cani roma, allevamento di tor lupara, alani tedeschi roma, volpino di pomerania roma" />
+<meta property="og:title" content="Allevamento Di Tor Lupara — Dal 1972">
+<meta property="og:description" content="Selezione professionale di Alani, Chihuahua e Spitz Nano a Roma dal 1972.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://TUODOMINIO.IT/assets/img/seo-cover.jpg">
+<meta property="og:url" content="https://TUODOMINIO.IT">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:'Inter',sans-serif;
+      background:#070707;
+      color:#f3f0ea;
+      overflow-x:hidden;
+    }
+
+    :root{
+      --gold:#d4b27a;
+      --champagne:#f4e7d0;
+      --dark:#0a0a0a;
+      --card:#111111b8;
+      --border:rgba(255,255,255,0.08);
+    }
+
+    /* Loader */
+
+    .loader{
+      position:fixed;
+      inset:0;
+      background:#000;
+      z-index:9999;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      flex-direction:column;
+      transition:1s;
+    }
+
+    .loader h1{
+      font-family:'Cormorant Garamond',serif;
+      font-size:4rem;
+      color:var(--gold);
+      letter-spacing:5px;
+    }
+
+    .loader-line{
+      width:0;
+      height:2px;
+      background:var(--gold);
+      margin-top:20px;
+      animation:load 2s forwards;
+    }
+
+    @keyframes load{
+      to{
+        width:240px;
+      }
+    }
+
+    /* Cursor */
+
+    .cursor{
+      width:20px;
+      height:20px;
+      border:1px solid var(--gold);
+      border-radius:50%;
+      position:fixed;
+      pointer-events:none;
+      transform:translate(-50%,-50%);
+      z-index:99999;
+      transition:transform .1s;
+      backdrop-filter:blur(5px);
+    }
+
+    /* Navbar */
+
+    nav{
+      position:fixed;
+      width:100%;
+      top:0;
+      left:0;
+      z-index:1000;
+      padding:25px 7%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      transition:.4s;
+    }
+
+    nav.scrolled{
+      background:rgba(0,0,0,.6);
+      backdrop-filter:blur(12px);
+      border-bottom:1px solid rgba(255,255,255,.08);
+    }
+
+    .logo{
+      font-family:'Cormorant Garamond',serif;
+      font-size:2rem;
+      color:var(--champagne);
+      letter-spacing:2px;
+    }
+
+   nav ul{
+  display:flex;
+  gap:28px;
+  list-style:none;
+  align-items:center;
+  flex-wrap:wrap;
+}
+    nav a{
+      text-decoration:none;
+      color:white;
+      font-size:.95rem;
+      letter-spacing:1px;
+      transition:.3s;
+    }
+
+    nav a:hover{
+      color:var(--gold);
+    }
+
+    /* Hero */
+
+    .hero{
+      height:100vh;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .hero video{
+  position:absolute;
+  top:65%;
+  left:70%;
+  transform:translate(-50%, -50%);
+  width:110%;
+  height:110%;
+  object-fit:contain;
+  object-position:center;
+  background:black;
+}
+
+    .hero-overlay{
+      position:absolute;
+      inset:0;
+      background:linear-gradient(to bottom,rgba(0,0,0,.4),rgba(0,0,0,.75));
+    }
+
+    .hero-content{
+  position:absolute;
+  top:55%;
+  left:5%;
+  transform:translateY(-50%);
+  z-index:2;
+
+  display:flex;
+  flex-direction:column;
+
+  max-width:800px;
+}
+
+    .hero-sub{
+      color:var(--gold);
+      letter-spacing:5px;
+      margin-bottom:20px;
+      font-size:.9rem;
+      text-transform:uppercase;
+    }
+
+    .hero h1{
+      font-family:'Cormorant Garamond',serif;
+      font-size:6rem;
+      line-height:1;
+      margin-bottom:25px;
+      font-weight:600;
+    }
+
+    .hero p{
+      font-size:1.1rem;
+      line-height:1.8;
+      color:#ddd;
+      max-width:650px;
+    }
+
+    .hero-btn{
+      margin-top:40px;
+      width:max-content;
+      padding:18px 40px;
+      border:1px solid rgba(255,255,255,.2);
+      background:rgba(255,255,255,.05);
+      backdrop-filter:blur(12px);
+      color:white;
+      text-decoration:none;
+      border-radius:50px;
+      transition:.4s;
+      overflow:hidden;
+      position:relative;
+    }
+
+    .hero-btn:hover{
+      background:var(--gold);
+      color:black;
+      transform:translateY(-3px);
+      box-shadow:0 10px 30px rgba(212,178,122,.4);
+    }
+
+    section{
+      padding:130px 8%;
+      position:relative;
+    }
+
+    .section-title{
+      font-family:'Cormorant Garamond',serif;
+      font-size:4rem;
+      margin-bottom:20px;
+      color:var(--champagne);
+    }
+
+    .section-sub{
+      color:#b5b5b5;
+      max-width:700px;
+      line-height:1.8;
+      margin-bottom:70px;
+    }
+
+    /* Glass Cards */
+
+    .glass{
+      background:rgba(255,255,255,.04);
+      border:1px solid rgba(255,255,255,.08);
+      backdrop-filter:blur(14px);
+      border-radius:30px;
+    }
+
+    /* Story */
+
+    .story-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:50px;
+      align-items:center;
+    }
+
+    .story-img{
+      height:650px;
+      border-radius:30px;
+      overflow:hidden;
+      position:relative;
+    }
+
+    .story-img img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      transition:1s;
+    }
+
+    .story-img:hover img{
+      transform:scale(1.08);
+    }
+
+    .story-text{
+      padding:40px;
+    }
+
+    .story-text h3{
+      font-size:2rem;
+      margin-bottom:20px;
+      color:var(--gold);
+      font-family:'Cormorant Garamond',serif;
+    }
+
+    .story-text p{
+      line-height:1.9;
+      color:#ccc;
+      margin-bottom:25px;
+    }
+
+    /* Breeds */
+
+    .breed-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:35px;
+    }
+
+    .breed-card{
+      position:relative;
+      overflow:hidden;
+      border-radius:30px;
+      min-height:500px;
+      cursor:pointer;
+      transition:.6s;
+    }
+
+    .breed-card:hover{
+      transform:translateY(-10px);
+    }
+
+    .breed-card img{
+      position:absolute;
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      transition:1s;
+    }
+
+    .breed-card:hover img{
+      transform:scale(1.1);
+    }
+
+    .breed-overlay{
+      position:absolute;
+      inset:0;
+      background:linear-gradient(to top,rgba(0,0,0,.9),rgba(0,0,0,.15));
+      display:flex;
+      flex-direction:column;
+      justify-content:flex-end;
+      padding:35px;
+    }
+
+    .breed-overlay h3{
+      font-family:'Cormorant Garamond',serif;
+      font-size:2.5rem;
+      margin-bottom:10px;
+    }
+
+    .breed-overlay p{
+      color:#d1d1d1;
+      line-height:1.7;
+    }
+
+    /* Gallery */
+
+    .gallery{
+      columns:3 300px;
+      column-gap:20px;
+    }
+    .gallery img.alano-fix{
+  max-height:420px;
+  object-fit:cover;
+}
+
+    .gallery img{
+      width:100%;
+      margin-bottom:20px;
+      border-radius:20px;
+      transition:.5s;
+      cursor:pointer;
+    }
+
+    .gallery img:hover{
+      transform:scale(.98);
+      opacity:.8;
+    }
+
+    /* Founder */
+
+    .founder{
+      background:linear-gradient(135deg,#111,#000);
+      border:1px solid rgba(255,255,255,.06);
+      border-radius:40px;
+      padding:80px;
+      text-align:center;
+    }
+
+    .founder h2{
+      font-family:'Cormorant Garamond',serif;
+      font-size:4rem;
+      margin-bottom:20px;
+      color:var(--gold);
+    }
+
+    .founder p{
+      max-width:850px;
+      margin:auto;
+      line-height:2;
+      color:#cfcfcf;
+      font-size:1.1rem;
+    }
+
+    /* Testimonials */
+
+    .testimonials{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:30px;
+    }
+
+    .testimonial{
+      padding:40px;
+    }
+
+    .testimonial p{
+      line-height:1.9;
+      color:#d0d0d0;
+      margin-bottom:20px;
+    }
+
+    .testimonial h4{
+      color:var(--gold);
+      font-weight:500;
+    }
+
+    /* Contact */
+
+    .contact-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:40px;
+    }
+
+    .contact-card{
+      padding:50px;
+    }
+
+    .contact-card h3{
+      font-size:2rem;
+      margin-bottom:30px;
+      font-family:'Cormorant Garamond',serif;
+      color:var(--gold);
+    }
+
+    .contact-card p{
+      margin-bottom:15px;
+      color:#d5d5d5;
+    }
+
+    form{
+      display:flex;
+      flex-direction:column;
+      gap:20px;
+    }
+
+    input,textarea{
+      background:#111;
+      border:1px solid rgba(255,255,255,.08);
+      padding:18px;
+      border-radius:15px;
+      color:white;
+      outline:none;
+    }
+
+    button{
+      padding:18px;
+      border:none;
+      background:var(--gold);
+      color:black;
+      font-weight:600;
+      border-radius:15px;
+      cursor:pointer;
+      transition:.4s;
+    }
+
+    button:hover{
+      transform:translateY(-3px);
+      box-shadow:0 10px 30px rgba(212,178,122,.3);
+    }
+
+    footer{
+      padding:50px 8%;
+      border-top:1px solid rgba(255,255,255,.08);
+      display:flex;
+      justify-content:space-between;
+      flex-wrap:wrap;
+      gap:20px;
+      color:#888;
+    }
+
+    footer h3{
+      color:var(--champagne);
+      font-family:'Cormorant Garamond',serif;
+      font-size:2rem;
+    }
+
+    /* Responsive */
+
+    @media(max-width:900px){
+
+      .hero h1{
+        font-size:4rem;
+      }
+
+      .story-grid,
+      .contact-grid{
+        grid-template-columns:1fr;
+      }
+
+      nav ul{
+        display:none;
+      }
+
+      .section-title{
+        font-size:3rem;
+      }
+
+      .founder{
+        padding:40px;
+      }
+
+      .founder h2{
+        font-size:3rem;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div class="loader">
+  <h1>ALLEVAMENTO DI TOR LUPARA</h1>
+  <div class="loader-line"></div>
+</div>
+
+<div class="cursor"></div>
+
+<nav id="navbar">
+  <div class="logo">Allevamento Di Tor Lupara</div>
+
+  <ul>
+    <li><a href="portfolio/chi-siamo.html">Chi siamo</a></li>
+    <li><a href="portfolio/chi-siamo.html#titoli">Titoli</a></li>
+    <li><a href="#breeds">Razze</a></li>
+    <li><a href="portfolio/galleria.html">Galleria</a></li>
+    <li><a href="portfolio/chi-siamo.html#biografia">Storia</a></li>
+    <li><a href="portfolio/contatti.html">Contatti</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+
+  <video autoplay muted loop playsinline>
+    <source src="assets/img/portfolio/video-header/header.mp4" type="video/mp4">
+  </video>
+
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+
+    <div class="hero-sub">Dal 1972 — Selezione e Passione</div>
+
+    <h1>
+      Allevamento<br>
+      Di Tor Lupara
+    </h1>
+
+    <p>
+      Una storia di famiglia tramandata nel tempo.<br>
+      Tradizione, eleganza e amore per la selezione genealogica<br>
+      di Alani, Chihuahua e Spitz nano.
+    </p>
+
+    <a href="#about" class="hero-btn">Scopri l’allevamento</a>
+
+  </div>
+
+</section>
+
+
+<section id="breeds">
+
+  <h2 class="section-title">Le nostre razze</h2>
+
+  <p class="section-sub">
+    Eleganza, carattere e selezione accurata.
+  </p>
+
+  <div class="breed-grid">
+
+    <div class="breed-card glass">
+      <img src="assets/img/portfolio/razze/alano.jpg" alt="Alani Di Tor Lupara">
+      <div class="breed-overlay">
+        <h3>Alano Tedesco</h3>
+        <p>Potenza, nobiltà e presenza scenica inconfondibile.</p>
+      </div>
+    </div>
+
+    <div class="breed-card glass">
+      <img src="assets/img/portfolio/razze/chiuaua.jpg" alt="Chihuahua Di Tor Lupara">
+      <div class="breed-overlay">
+        <h3>Chihuahua</h3>
+        <p>Eleganza compatta, carattere deciso e incredibile dolcezza.</p>
+      </div>
+    </div>
+
+    <div class="breed-card glass">
+      <img src="assets/img/portfolio/razze/spitz.jpg" alt="Spitz Nano Di Tor Lupara">
+      <div class="breed-overlay">
+        <h3>Spitz Nano</h3>
+        <p>Vivacità, bellezza e fascino raffinato.</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<section id="gallery">
+
+  <h2 class="section-title">Galleria Premium</h2>
+
+  <p class="section-sub">
+    Momenti, dettagli e passione catturati nel tempo.
+  </p>
+
+  <div class="gallery">
+
+    <img src="assets/img/portfolio/galleria-premium/bianco.jpg">
+    <img src="assets/img/portfolio/galleria-premium/arancio.jpg">
+    <img src="assets/img/portfolio/galleria-premium/marrone.jpg">
+    <img src="assets/img/portfolio/galleria-premium/chihuahua.jpg">
+    <img src="assets/img/portfolio/galleria-premium/alano.jpg">
+    <img class="alano-fix" src="assets/img/portfolio/galleria-premium/alano2.jpg">
+
+  </div>
+
+</section>
+
+<section id="history">
+
+  <div class="founder">
+
+    <h2>Una memoria che continua nel tempo</h2>
+
+    <p>
+      Dietro Allevamento Di Tor Lupara esiste una storia fatta di famiglia, passione
+      e dedizione assoluta. Ogni generazione ha custodito la stessa visione:
+      allevare con amore, serietà e rispetto per la genealogia.
+      <br><br>
+      Il ricordo del fondatore continua a vivere attraverso ogni cucciolo,
+      ogni selezione e ogni traguardo raggiunto.
+      <br><br>
+      Dal 1972 fino a oggi, la tradizione continua.
+    </p>
+
+  </div>
+
+</section>
+
+<section>
+
+  <h2 class="section-title">Testimonianze</h2>
+
+  <div class="testimonials">
+
+    <div class="testimonial glass">
+      <p>
+        “Professionalità, passione e cani meravigliosi.
+        Un allevamento che trasmette amore autentico.”
+      </p>
+      <h4>— Famiglia R.</h4>
+    </div>
+
+    <div class="testimonial glass">
+      <p>
+        “Eleganza, esperienza e disponibilità incredibile.
+        Una realtà rara.”
+      </p>
+      <h4>— Marco T.</h4>
+    </div>
+
+    <div class="testimonial glass">
+      <p>
+        “Abbiamo trovato non solo un cucciolo,
+        ma una famiglia.”
+      </p>
+      <h4>— Giulia e Andrea</h4>
+    </div>
+
+  </div>
+
+</section>
+
+<section id="contact">
+
+  <h2 class="section-title">Contatti</h2>
+
+  <div class="contact-grid">
+
+    <div class="contact-card glass">
+
+      <h3>Informazioni</h3>
+
+      <p>📍 Via Della Selva 31, Sant'Angelo Romano 00010, (RM)</p>
+      <p>📞 +39 338 112 3221</p>
+      <p>✉️ torlupara@torlupara.it</p>
+
+      <br>
+
+      <p>
+        Per informazioni sui cuccioli, disponibilità
+        o visite in allevamento contattaci direttamente.
+      </p>
+
+    </div>
+
+  
+<div class="contact-card glass">
+
+  <h3>Dove siamo</h3>
+
+  <a 
+    href="https://www.google.com/maps?q=Via+della+Selva+31+Sant'Angelo+Romano+00010+RM"
+    target="_blank"
+    style="display:block; text-decoration:none;"
+  >
+
+    <div style="
+      position:relative;
+      overflow:hidden;
+      border-radius:25px;
+      height:420px;
+      border:1px solid rgba(255,255,255,.08);
+    ">
+
+      <iframe
+        src="https://www.google.com/maps?q=Via+della+Selva+31+Sant'Angelo+Romano+00010+RM&output=embed"
+        width="100%"
+        height="100%"
+        style="border:0; filter:grayscale(1) contrast(1.1) brightness(.9);"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+
+      <div style="
+        position:absolute;
+        inset:0;
+        background:linear-gradient(to top, rgba(0,0,0,.45), rgba(0,0,0,.05));
+        display:flex;
+        align-items:flex-end;
+        padding:25px;
+      ">
+
+        <div>
+          <h4 style="
+            font-size:1.4rem;
+            color:#d4b27a;
+            margin-bottom:8px;
+            font-family:'Cormorant Garamond', serif;
+          ">
+            Via della Selva 31
+          </h4>
+
+          <p style="
+            color:#f1f1f1;
+            font-size:.95rem;
+            letter-spacing:.5px;
+          ">
+            Sant'Angelo Romano • 00010 RM
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </a>
+
+</div>
+
+
+  </div>
+
+</section>
+
+<footer>
+
+  <div>
+    <h3>Allevamento Di Tor Lupara</h3>
+  </div>
+
+  <div>
+    © 2026 — Tutti i diritti riservati
+  </div>
+
+</footer>
+
+<script>
+
+  gsap.registerPlugin(ScrollTrigger);
+
+  // Loader
+
+  window.addEventListener("load", () => {
+
+    setTimeout(() => {
+
+      document.querySelector(".loader").style.opacity = "0";
+
+      setTimeout(() => {
+        document.querySelector(".loader").style.display = "none";
+      },1000);
+
+    },2200);
+
+  });
+
+  // Navbar scroll
+
+  const nav = document.getElementById("navbar");
+
+  window.addEventListener("scroll", () => {
+
+    if(window.scrollY > 50){
+      nav.classList.add("scrolled");
+    } else {
+      nav.classList.remove("scrolled");
+    }
+
+  });
+
+  // Cursor
+
+  const cursor = document.querySelector(".cursor");
+
+  document.addEventListener("mousemove",(e)=>{
+    cursor.style.left = e.clientX + "px";
+    cursor.style.top = e.clientY + "px";
+  });
+
+  // Hero animation
+
+  gsap.from(".hero-sub",{
+    opacity:0,
+    y:40,
+    duration:1,
+    delay:2
+  });
+
+  gsap.from(".hero h1",{
+    opacity:0,
+    y:80,
+    duration:1.5,
+    delay:2.2
+  });
+
+  gsap.from(".hero p",{
+    opacity:0,
+    y:40,
+    duration:1,
+    delay:2.5
+  });
+
+  gsap.from(".hero-btn",{
+    opacity:0,
+    y:40,
+    duration:1,
+    delay:2.8
+  });
+
+  // Reveal animations
+
+  gsap.utils.toArray("section").forEach(section => {
+
+    gsap.from(section,{
+      opacity:0,
+      y:100,
+      duration:1.2,
+      scrollTrigger:{
+        trigger:section,
+        start:"top 80%"
+      }
+    });
+
+  });
+
+  // Parallax images
+
+  gsap.utils.toArray(".story-img img, .breed-card img").forEach(img=>{
+
+    gsap.to(img,{
+      y:50,
+      scrollTrigger:{
+        trigger:img,
+        scrub:true
+      }
+    });
+
+  });
+
+</script>
+
+</body>
+</html>
+

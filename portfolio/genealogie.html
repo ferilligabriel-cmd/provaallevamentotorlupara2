@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Genealogie | Allevamento Di Tor Lupara</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{margin:0;padding:0;box-sizing:border-box;}
+
+    body{
+      font-family:'Inter',sans-serif;
+      background:#070707;
+      color:#f3f0ea;
+      overflow-x:hidden;
+    }
+
+    :root{
+      --gold:#d4b27a;
+      --champagne:#f4e7d0;
+      --border:rgba(255,255,255,0.08);
+    }
+
+    /* 🌑 BACKGROUND EFFECT */
+    body::before{
+      content:"";
+      position:fixed;
+      inset:0;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(212,178,122,0.08), transparent 40%),
+        radial-gradient(circle at 80% 70%, rgba(244,231,208,0.05), transparent 45%);
+      pointer-events:none;
+      z-index:-1;
+    }
+
+    section{
+      padding:90px 8%;
+      position:relative;
+    }
+
+    .section-title{
+      font-family:'Cormorant Garamond',serif;
+      font-size:3.5rem;
+      color:var(--champagne);
+      margin-bottom:15px;
+    }
+
+    .section-sub{
+      color:#b5b5b5;
+      max-width:750px;
+      line-height:1.7;
+      margin-bottom:40px;
+    }
+
+    /* GLASS */
+    .glass{
+      background:rgba(255,255,255,.04);
+      border:1px solid var(--border);
+      backdrop-filter:blur(14px);
+      border-radius:28px;
+    }
+
+    /* HERO */
+    .hero{
+      padding-top:140px;
+      padding-bottom:60px;
+    }
+
+    .hero h1{
+      font-family:'Cormorant Garamond',serif;
+      font-size:4.8rem;
+      margin-bottom:15px;
+    }
+
+    .hero p{
+      max-width:750px;
+      color:#cfcfcf;
+      line-height:1.8;
+    }
+
+    /* floating decorative line */
+    .line{
+      width:120px;
+      height:1px;
+      background:var(--gold);
+      margin:25px 0;
+      opacity:.6;
+    }
+
+    /* GRID */
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      padding:30px;
+      transition:.4s;
+    }
+
+    .card:hover{
+      transform:translateY(-6px);
+    }
+
+    .card h3{
+      font-family:'Cormorant Garamond',serif;
+      font-size:2rem;
+      color:var(--gold);
+      margin-bottom:10px;
+    }
+
+    .card p{
+      color:#cfcfcf;
+      line-height:1.7;
+      margin-bottom:15px;
+    }
+
+    .card ul{
+      list-style:none;
+    }
+
+    .card li{
+      padding:6px 0;
+      border-bottom:1px solid rgba(255,255,255,0.05);
+      color:#bdbdbd;
+      font-size:.9rem;
+    }
+
+    /* METHOD */
+    .steps{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+      gap:15px;
+    }
+
+    .step{
+      padding:20px;
+      border-radius:20px;
+      background:rgba(255,255,255,.03);
+      border:1px solid var(--border);
+      text-align:center;
+      color:#ddd;
+      font-size:.95rem;
+    }
+
+    /* CTA */
+    .cta{
+      margin-top:60px;
+      padding:60px;
+      border-radius:35px;
+      background:linear-gradient(135deg,#111,#000);
+      border:1px solid var(--border);
+      text-align:center;
+    }
+
+    .cta h2{
+      font-family:'Cormorant Garamond',serif;
+      font-size:3rem;
+      color:var(--gold);
+      margin-bottom:10px;
+    }
+
+    .cta p{
+      max-width:700px;
+      margin:auto;
+      color:#cfcfcf;
+      line-height:1.7;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:25px;
+      padding:14px 32px;
+      border-radius:50px;
+      background:var(--gold);
+      color:#000;
+      text-decoration:none;
+      font-weight:600;
+      transition:.3s;
+    }
+
+    .btn:hover{
+      transform:translateY(-3px);
+    }
+
+  </style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Genealogie selezionate</h1>
+
+  <div class="line"></div>
+
+  <p>
+    Un archivio genetico costruito in oltre 50 anni di selezione.
+    Ogni linea di sangue è documentata, testata e mantenuta secondo criteri
+    morfologici, sanitari e comportamentali estremamente rigorosi.
+  </p>
+</section>
+
+<!-- INTRO -->
+<section>
+
+  <h2 class="section-title">Tracciabilità genetica</h2>
+  <p class="section-sub">
+    Ogni soggetto nasce da un programma selettivo controllato.
+    L’obiettivo è preservare tipicità, salute e stabilità caratteriale.
+  </p>
+
+  <div class="grid">
+
+    <div class="card glass">
+      <h3>Alano Tedesco</h3>
+      <p>Linee europee selezionate per struttura e temperamento.</p>
+      <ul>
+        <li>FCI lineage</li>
+        <li>Test displasia completi</li>
+        <li>Selezione caratteriale stabile</li>
+      </ul>
+    </div>
+
+    <div class="card glass">
+      <h3>Spitz Nano</h3>
+      <p>Selezione orientata a compattezza e tipicità da show line.</p>
+      <ul>
+        <li>Show line europea</li>
+        <li>Focus su mantello</li>
+        <li>Test genetici completi</li>
+      </ul>
+    </div>
+
+    <div class="card glass">
+      <h3>Chihuahua</h3>
+      <p>Equilibrio tra eleganza e solidità strutturale.</p>
+      <ul>
+        <li>Apple head selezionato</li>
+        <li>Carattere stabile</li>
+        <li>Controlli rotula</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- METHOD -->
+<section>
+
+  <h2 class="section-title">Metodo selettivo</h2>
+
+  <div class="steps">
+
+    <div class="step">Analisi genealogica</div>
+    <div class="step">Valutazione morfologica</div>
+    <div class="step">Test sanitari</div>
+    <div class="step">Accoppiamenti programmati</div>
+    <div class="step">Controllo cucciolate</div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section>
+
+  <div class="cta">
+    <h2>Linee di sangue disponibili</h2>
+    <p>
+      Contattaci per approfondire genealogie, disponibilità e programmi di selezione attivi.
+    </p>
+
+    <a href="contatti.html" class="btn">Contattaci</a>
+  </div>
+
+</section>
+
+</body>
+</html>

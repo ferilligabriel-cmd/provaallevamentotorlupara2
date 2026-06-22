@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Galleria — Allevamento Di Tor Lupara</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#070707;
+  color:#f2f2f2;
+  font-family:'Inter',sans-serif;
+}
+
+/* NAV */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:20px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(0,0,0,.6);
+  backdrop-filter:blur(10px);
+  z-index:1000;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:20px;
+}
+
+/* BANNER */
+.banner{
+  margin-top:90px;
+  padding:40px 8%;
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+.dot{
+  width:12px;
+  height:12px;
+  border-radius:50%;
+  background:#00ff7b;
+  box-shadow:0 0 15px #00ff7b;
+  animation:pulse 1.8s infinite;
+}
+
+@keyframes pulse{
+  0%{transform:scale(1); opacity:1;}
+  50%{transform:scale(1.6); opacity:.5;}
+  100%{transform:scale(1); opacity:1;}
+}
+
+.banner h1{
+  font-family:'Cormorant Garamond',serif;
+  font-size:2.5rem;
+}
+
+/* SECTION */
+section{
+  padding:80px 8%;
+}
+
+.section-title{
+  font-size:2.5rem;
+  font-family:'Cormorant Garamond',serif;
+  margin-bottom:30px;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:25px;
+}
+
+/* CARD 3D */
+.card{
+  background:#111;
+  border-radius:20px;
+  overflow:hidden;
+  transition:.5s;
+  transform-style:preserve-3d;
+  cursor:pointer;
+}
+
+.card:hover{
+  transform:translateY(-10px) scale(1.03) rotateX(5deg);
+  box-shadow:0 20px 40px rgba(0,0,0,.5);
+}
+
+.card img{
+  width:100%;
+  height:240px;
+  object-fit:cover;
+}
+
+.card-content{
+  padding:15px;
+}
+
+.card-content h4{
+  color:#d4b27a;
+  margin-bottom:5px;
+  font-family:'Cormorant Garamond',serif;
+}
+
+.card-content p{
+  font-size:.9rem;
+  color:#ccc;
+}
+
+/* AVAILABLE */
+.available{
+  padding:0 8%;
+}
+
+.available-card{
+  width:300px;
+  border-radius:20px;
+  overflow:hidden;
+  background:#111;
+}
+
+.available-card img{
+  width:100%;
+  height:260px;
+  object-fit:cover;
+}
+
+.available-card .info{
+  padding:15px;
+}
+
+.available-card h3{
+  color:#d4b27a;
+  font-family:'Cormorant Garamond',serif;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div>Allevamento Di Tor Lupara</div>
+  <div>
+    <a href="../index.html">Home</a>
+    <a href="chi-siamo.html">Chi siamo</a>
+  </div>
+</nav>
+
+<!-- BANNER -->
+<div class="banner">
+  <div class="dot"></div>
+  <h1>Cuccioli disponibili</h1>
+</div>
+
+<!-- DISPONIBILI -->
+<section class="available">
+  <div class="available-card">
+    <img src="assets/img/galleria/spitz.jpg" alt="">
+    <div class="info">
+      <h3>Spitz Nano</h3>
+      <p>Maschio disponibile — pedigree ENCI — ottima linea genetica</p>
+    </div>
+  </div>
+</section>
+
+<!-- ALANI -->
+<section>
+  <h2 class="section-title">Alani</h2>
+  <div class="grid">
+
+    <!-- 10 CARD -->
+    <div class="card"><img src="assets/img/galleria/alano1.jpg"><div class="card-content"><h4>Alano 1</h4><p>Pedigree ENCI - Linea tedesca</p></div></div>
+    <div class="card"><img src="assets/img/galleria/alano2.jpg"><div class="card-content"><h4>Alano 2</h4><p>Maschio - alta genealogia</p></div></div>
+    <div class="card"><img src="assets/img/galleria/alano3.jpg"><div class="card-content"><h4>Alano 3</h4><p>Fattrice selezionata</p></div></div>
+    <div class="card"><img src="assets/img/galleria/alano4.jpg"><div class="card-content"><h4>Alano 4</h4><p>Linea campioni</p></div></div>
+    <div class="card"><img src="assets/img/galleria/alano5.jpg"><div class="card-content"><h4>Alano 5</h4><p>Pedigree internazionale</p></div></div>
+    <div class="card"><img src="assets/img/galleria/alano6.jpg"><div class="card-content"><h4>Alano 6</h4><p>Struttura eccellente</p></div></div>
+    <div class="card"><img src="assets/img/galleria/alano7.jpg"><div class="card-content"><h4>Alano 7</h4><p>Selezione avanzata</p></div></div>
+    <div class="card"><img src="assets/img/galleria/alano8.jpg"><div class="card-content"><h4>Alano 8</h4><p>Linea forte</p></div></div>
+    <div class="card"><img src="assets/img/galleria/alano9.jpg"><div class="card-content"><h4>Alano 9</h4><p>Tipicità perfetta</p></div></div>
+    <div class="card"><img src="assets/img/galleria/alano10.jpg"><div class="card-content"><h4>Alano 10</h4><p>Riproduttore selezionato</p></div></div>
+
+  </div>
+</section>
+
+<!-- CHIHUAHUA -->
+<section>
+  <h2 class="section-title">Chihuahua</h2>
+  <div class="grid">
+
+    <!-- 10 CARD -->
+    <div class="card"><img src="assets/img/galleria/ch1.jpg"><div class="card-content"><h4>Chihuahua 1</h4><p>Femmina toy</p></div></div>
+    <div class="card"><img src="assets/img/galleria/ch2.jpg"><div class="card-content"><h4>Chihuahua 2</h4><p>Linea compatta</p></div></div>
+    <div class="card"><img src="assets/img/galleria/ch3.jpg"><div class="card-content"><h4>Chihuahua 3</h4><p>Pedigree ENCI</p></div></div>
+    <div class="card"><img src="assets/img/galleria/ch4.jpg"><div class="card-content"><h4>Chihuahua 4</h4><p>Struttura fine</p></div></div>
+    <div class="card"><img src="assets/img/galleria/ch5.jpg"><div class="card-content"><h4>Chihuahua 5</h4><p>Occhi grandi</p></div></div>
+    <div class="card"><img src="assets/img/galleria/ch6.jpg"><div class="card-content"><h4>Chihuahua 6</h4><p>Linea selezionata</p></div></div>
+    <div class="card"><img src="assets/img/galleria/ch7.jpg"><div class="card-content"><h4>Chihuahua 7</h4><p>Piccola taglia</p></div></div>
+    <div class="card"><img src="assets/img/galleria/ch8.jpg"><div class="card-content"><h4>Chihuahua 8</h4><p>Carattere dolce</p></div></div>
+    <div class="card"><img src="assets/img/galleria/ch9.jpg"><div class="card-content"><h4>Chihuahua 9</h4><p>Selezione top</p></div></div>
+    <div class="card"><img src="assets/img/galleria/ch10.jpg"><div class="card-content"><h4>Chihuahua 10</h4><p>Riproduttore femmina</p></div></div>
+
+  </div>
+</section>
+
+<!-- SPITZ -->
+<section>
+  <h2 class="section-title">Spitz Nano</h2>
+  <div class="grid">
+
+    <div class="card"><img src="assets/img/galleria/sp1.jpg"><div class="card-content"><h4>Spitz 1</h4><p>Volpino arancio</p></div></div>
+    <div class="card"><img src="assets/img/galleria/sp2.jpg"><div class="card-content"><h4>Spitz 2</h4><p>Linea compatta</p></div></div>
+    <div class="card"><img src="assets/img/galleria/sp3.jpg"><div class="card-content"><h4>Spitz 3</h4><p>Pedigree selezionato</p></div></div>
+    <div class="card"><img src="assets/img/galleria/sp4.jpg"><div class="card-content"><h4>Spitz 4</h4><p>Forte pelo</p></div></div>
+    <div class="card"><img src="assets/img/galleria/sp5.jpg"><div class="card-content"><h4>Spitz 5</h4><p>Piccola taglia</p></div></div>
+    <div class="card"><img src="assets/img/galleria/sp6.jpg"><div class="card-content"><h4>Spitz 6</h4><p>Linea show</p></div></div>
+    <div class="card"><img src="assets/img/galleria/sp7.jpg"><div class="card-content"><h4>Spitz 7</h4><p>Volpino classico</p></div></div>
+    <div class="card"><img src="assets/img/galleria/sp8.jpg"><div class="card-content"><h4>Spitz 8</h4><p>Occhi scuri</p></div></div>
+    <div class="card"><img src="assets/img/galleria/sp9.jpg"><div class="card-content"><h4>Spitz 9</h4><p>Struttura compatta</p></div></div>
+    <div class="card"><img src="assets/img/galleria/sp10.jpg"><div class="card-content"><h4>Spitz 10</h4><p>Riproduttore</p></div></div>
+
+  </div>
+</section>
+
+</body>
+</html>
